@@ -35,9 +35,9 @@ For each point-in-time market snapshot, isolate two sessions with identical poli
 
 Define $Y_i(z)$ as net marked cash change for a precommitted horizon, after transaction costs and inference expenditure under tool availability $z$. The paired intention-to-treat estimator is
 
-$$
+```math
 \widehat{\tau}=\frac{1}{N}\sum_{i=1}^{N}\left[Y_i(1)-Y_i(0)\right].
-$$
+```
 
 Tool use is post-treatment. Conditioning on calls made would reintroduce selection. The primary comparison includes slots with no trades. Preserve a second outcome excluding model cost to expose the mechanism. Price all policies on the same quoted side, size, delay and funding assumptions. Recompute under adverse execution and evaluate failed orders separately. Model market impact or restrict inference to shadow quantities for which a price-taking approximation is defensible.
 

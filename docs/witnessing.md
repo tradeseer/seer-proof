@@ -1,34 +1,70 @@
 # Independent witnessing | Protocol v0.2
 
-**Research statement.** A sender who retains three valid, independent delivery receipts for a signed envelope can demonstrate a contradiction if a later valid opening in the same registered experiment silently substitutes a different decision, pass or absence at that index. A verifier requiring a matching quorum cannot accept that substitution under the stated assumptions.
+**What can a sender prove after the operator rewrites a decision?** A retained certificate binds three observers to the same signed message at one index in one registered experiment. A different valid disclosure at that index gives the sender a checkable contradiction, even without the original price tape or a final seal.
 
-The mechanism uses four distinct Ed25519 keys, individually verifiable receipts, durable single-assignment registers and a fixed externally authenticated roster. It runs locally on Node.js 22.13+ using [node:sqlite](https://nodejs.org/download/release/v22.14.0/docs/api/sqlite.html). The demonstration creates four processes on one machine. One administrator can control the entire experiment. Actual separation of trust requires independent operators, clocks, storage and delivery paths.
+The verifier needs an independently authenticated roster. The local demo uses four Ed25519 keys and four SQLite journals on one host. A single administrator can control all four. An independent deployment needs separate operators, clocks, storage and delivery paths. [Security assumptions](../SECURITY.md)
 
 ## Try a concrete dispute
 
+Use a POSIX shell in the repository root with Node.js 22.13+ and its [SQLite module](https://nodejs.org/download/release/v22.14.0/docs/api/sqlite.html). Keep the same shell for all three steps. The demo generates fresh keys and timestamps on every run. Only the public evidence goes into the directory below.
+
+### 1. Save both signed records
+
 ```sh
 out=$(mktemp -d)
-node research/witness-demo.mjs "$out/evidence"
+d="$out/evidence"
+node research/witness-demo.mjs "$d"
+node src/cli.mjs "$d/epoch.json" "$d/pins.json"
+node src/cli.mjs "$d/alternate.json" "$d/alternatePins.json"
 ```
 
-Run the following from the repository root in the same shell. The example uses fresh keys and wall time, so the signatures vary.
+Read `net.agent` in each report. The original shows `-4250000` microUSD. The alternative shows `2873500`. The operator controls the three base signing roles and can replace a losing entry with a timeout, replace its review with a flat record, and sign a new chain. The registration stays the same. The terminal checkpoint changes.
+
+### 2. Hold the receipt fixed
+
+Challenge each disclosure with the **same certificate**. Each command checks the proposed record against its own pins before comparing the certified message. The second command intentionally exits with code 4. The shell checks that code so readers using `set -e` can continue.
 
 ```sh
-d="$out/evidence"
-node witness/cli.mjs "$d/config.json" "$d/logs.json" "$d/epoch.json" "$d/pins.json"
-node witness/cli.mjs "$d/config.json" "$d/unsealed.json"
-node witness/challenge.mjs "$d/config.json" "$d/certificate.json" "$d/alternate.json" "$d/alternatePins.json"
-node witness/cli.mjs "$d/config.json" "$d/logs.json" "$d/alternate.json" "$d/alternatePins.json"
+node witness/challenge.mjs "$d/config.json" "$d/certificate.json" "$d/epoch.json" "$d/pins.json"
+node witness/challenge.mjs "$d/config.json" "$d/certificate.json" "$d/alternate.json" "$d/alternatePins.json" || test "$?" -eq 4
 ```
 
-| Invocation | Expected outcome |
-| --- | --- |
-| Original transcript | Exit 0, `WITNESSED_PAPER`, −4,250,000 microUSD |
-| Before disclosure | Exit 3, `NO_SEAL_QUORUM`, no score |
-| Standalone challenge | Exit 4, `CONTRADICTION` at zero-based index 2 |
-| Reissued transcript and replacement pins | Exit 1, `OBSERVATION_MISMATCH` |
+| Record | `seq` | `value` compared with `claimed` | Status | Exit |
+| --- | ---: | --- | --- | ---: |
+| Original | 2 | Equal | `MATCH` | 0 |
+| Reissued | 2 | Different | `CONTRADICTION` | 4 |
 
-The operator controls all three original fixture roles, including the original witness. It replaces the loss with a timeout and flat review, regenerates the entire original hash chain and proposes a new terminal pin. The original paper verifier with those substituted pins computes +2,873,500 microUSD. The independent requester retained receipts for the losing entry before disclosure. The challenger needs only the trusted configuration, that certificate and the disputed opening. It does not need the original market tape or the cooperation of a witness at challenge time. `MATCH` checks one envelope only. A contradiction exposes inconsistent statements. It does not establish motive or the true trade economics.
+Sequence 2 is the second entry. `value` is the digest retained at decision time. `claimed` comes from the disclosed history. This comparison covers one envelope. It cannot establish intent, price accuracy or the completeness of other accounts.
+
+### 3. Check the entire history
+
+```sh
+node witness/cli.mjs "$d/config.json" "$d/logs.json" "$d/epoch.json" "$d/pins.json"
+node witness/cli.mjs "$d/config.json" "$d/unsealed.json" || test "$?" -eq 3
+node witness/cli.mjs "$d/config.json" "$d/logs.json" "$d/alternate.json" "$d/alternatePins.json" || test "$?" -eq 1
+```
+
+| Evidence | Outcome | Exit |
+| --- | --- | ---: |
+| Sealed journals and original record | `WITNESSED_PAPER`, −4,250,000 microUSD | 0 |
+| Journals before disclosure | `NO_SEAL_QUORUM`, no score | 3 |
+| Sealed journals and reissued record | `OBSERVATION_MISMATCH`, rejected | 1 |
+
+The [documentation check](../research/check-docs.mjs) compares the demo summary with the README and reruns the seven CLI invocations above. The [verifier](../witness/policy.mjs) handles the single-message challenge and the full audit separately.
+
+```mermaid
+sequenceDiagram
+    participant A as Financial agent
+    participant W as Four observers
+    participant P as Publisher
+    participant V as Verifier
+    A->>W: Signed commitment at decision time
+    W-->>A: Durable receipts from distinct keys
+    A->>V: Retained delivery certificate
+    P->>V: Proposed opening and replacement pins
+    V->>V: Compare the certified and disclosed envelopes
+    W-->>V: Journals for full audit
+```
 
 ## Trust provisioning and capture
 
@@ -73,9 +109,9 @@ For sequence $j$, the admissible half-open window starts at $t_0+(6\lfloor j/2\r
 
 ## Non-equivocation argument
 
-For a fixed authenticated roster of $n$ voters, two certificates with quorum size $q$ intersect in at least $2q-n$ identities. At most $f$ may equivocate. Safety requires $2q-n>f$. Obtaining a quorum despite $f$ silent observers requires $q\le n-f$ when all other parties receive the same input on time. For $(n,q,f)=(4,3,1)$, every two quorums share at least two identities and at least one honest observer. That observer cannot sign two values for the same scope and index. Collision resistance binds the envelope to its digest. Signature unforgeability binds receipts to their issuers.
+For a fixed authenticated roster of $n$ voters, two certificates with quorum size $q$ intersect in at least $2q-n$ identities. At most $f$ may equivocate. Safety requires $2q-n\gt f$. Obtaining a quorum despite $f$ silent observers requires $q\le n-f$ when all other parties receive the same input on time. For $(n,q,f)=(4,3,1)$, every two quorums share at least two identities and at least one honest observer. That observer cannot sign two values for the same scope and index. Collision resistance binds the envelope to its digest. Signature unforgeability binds receipts to their issuers.
 
-Run `node research/quorum.mjs`. The finite model enumerates ordered pairs of size-$q$ subsets and every fault set up to $f$, using bit masks. Supersets cannot reduce the intersection. Counts are logical cases, not probabilities.
+Run `node research/quorum.mjs`. The finite model enumerates ordered pairs of quorums with $q$ voters and every fault set of size at most $f$, using bit masks. Supersets cannot reduce the intersection. Each count gives the number of logical cases.
 
 | n, q, f | Cases | Potentially conflicting pairs | Quorum reachable with f silent |
 | --- | ---: | ---: | --- |

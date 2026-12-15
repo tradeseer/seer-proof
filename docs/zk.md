@@ -6,10 +6,10 @@
 
 Let the public statement be $x=(D,I,C,n,h_{\rm program},h_{\rm metric},y)$ with observer scope, registration, terminal digest, cohort size, program image identity, metric specification and permitted output. Let the private witness $w$ contain the base plan, full ordered openings, market path, salts and authenticated receipts. The target relation is
 
-$$
+```math
 \mathcal R(x,w)=\mathsf{Bind}(D,I,C,w)\land\mathsf{Cover}(n,w)\land
 \mathsf{Replay}(h_{\rm program},h_{\rm metric},w)=y .
-$$
+```
 
 Bind the **same** ordered transcript to every conjunct. A public key list supplied as an existential witness is insufficient. The verifier must independently authenticate the roster and registration. Version the verifier program and analysis profile, including withheld-score semantics. The public disclosure budget must also address dictionary attacks on small universes and leakage from differencing overlapping cohorts.
 
@@ -35,7 +35,7 @@ The [integer envelope program](../research/ranges.mjs) derives conservative boun
 
 An 80-bit signed representation covers these particular integers. It does not establish absence of wraparound in an arbitrary field. In a field with characteristic below these bounds, use constrained limbs, explicit carries, signed comparison gadgets and recomposition with injectivity proofs. Even for a large prime, range-constrain intermediates before using field equality to assert an integer relation.
 
-* **Rounding.** Enforce $qpb+9999=10000c+r$ with $0\le r<10000$ and bounded nonnegative $c$. Multiplication by a field inverse alone permits fractional fees.
+* **Rounding.** Enforce $qpb+9999=10000c+r$ with $0\le r\lt 10000$ and bounded nonnegative $c$. Multiplication by a field inverse alone permits fractional fees.
 * **Control flow.** Require Boolean selectors, a one-hot action family, adjacency of entry and management, legal transitions and canonical inactive lanes. Enforce that no active timeout can release a numeric score. Carry slot index, position sign, open exposure, accrued funding, cumulative deltas, high-water mark and drawdown in the transition state.
 * **Completeness.** Constrain $j_{k+1}=j_k+1$ from zero through $2n-1$. Specify a unique padding suffix with no cash or receipt effects. A multiset equality cannot enforce chronological order unless indices and transition state are also bound.
 * **Optional lookup argument.** [Logarithmic derivative lookups](https://eprint.iacr.org/2022/1530.pdf) can check membership in byte or transition tables with multiplicity accounting. Fiat-Shamir challenges must follow commitment to the relevant vectors. Constrain denominators and handle exceptional challenges according to the proof system. A lookup alone cannot show that every scheduled decision was delivered.
@@ -56,10 +56,10 @@ An 80-bit signed representation covers these particular integers. It does not es
 
 For relaxed R1CS, write $(Az)\circ(Bz)=uCz+E$. Combining two instances with challenge $r$ gives $z'=z_1+rz_2$ and $u'=u_1+ru_2$. The quadratic cross term requires
 
-$$
+```math
 T=(Az_1)\circ(Bz_2)+(Az_2)\circ(Bz_1)-u_1Cz_2-u_2Cz_1,
 \qquad E'=E_1+rT+r^2E_2 .
-$$
+```
 
 This algebra explains how one could accumulate fixed-shape slot transitions. A concrete scheme additionally needs binding commitments, challenge derivation, a recursive consistency mechanism and a final proof. The public checkpoint must bind the terminal accumulator to the registered history. The accumulator cannot force a publisher to reveal an unfavorable experiment.
 

@@ -1,15 +1,35 @@
 # Contributing to Seer Proof
 
-The most useful contribution is a small counterexample that changes a conclusion.
+Start with a result another reader can reproduce. A small synthetic example that overturns a claim is especially useful.
 
-1. State the claimed invariant and the weakest trust assumptions required to break it.
-2. Add a synthetic fixture and a deterministic regression case. Include one valid neighboring case.
-3. Run `node --test test/*.test.mjs`, `node research/reproduce.mjs` `node research/witness-demo.mjs`, `node research/quorum.mjs`, `node research/ranges.mjs` and `python3 research/oracle.py` from the repository root.
-4. For a protocol change, version the profile and include independent vectors. Do not rewrite published fixtures in place. For new metrics, define the population, time boundary, cash-flow conventions, units, estimand and failure modes.
-5. Keep examples synthetic and free of proprietary prompts, API tokens, private keys, provider logs and real account identifiers. The v0.1 fixture key derivation is intentionally public. Keep observer databases and their fresh private keys outside the repository.
+## Where to start
 
-Relevant open questions include how to enumerate adaptive triggers, how to detect withheld runs, and when aggregate venue data can identify path-dependent metrics. Contributions are under the [MIT license](LICENSE). See [security reporting](SECURITY.md) for sensitive findings.
+| Question | Start here | Test against |
+| --- | --- | --- |
+| Can a changed decision pass under the same retained receipt? | [Witness policy](witness/policy.mjs) | [Witness tests](test/witness.test.mjs) |
+| Can the same entries produce different net cash flows? | [Execution model](src/economics.mjs) | [Independent Python calculation](research/oracle.py) |
+| Can a selection beat a published deletion bound? | [Sensitivity algorithm](research/sensitivity.mjs) | [All 4,095 subsets](research/data/masks.csv) |
 
-### Figures and computing experiments
+For a public research issue, give the commit, runtime, exact command, claim under test, expected result and observed result. Include the smallest synthetic input that reproduces the difference and a neighboring case that still works. For sensitive findings, follow [security reporting](SECURITY.md#reporting).
 
-Run `node research/figures.mjs` to check the published SVGs and CSVs. Use `--write` only when intentionally regenerating them. Keep new benchmark samples separate from the archived reference run. Preserve machine metadata, repeat count, units and the timed region. Re-execute [the notebook](research/replication.ipynb) if the underlying analysis changes.
+## Before a pull request
+
+Use Node.js 22.13+ and Python 3.10+ from the repository root. No package install is required. These are the same checks as [continuous integration](.github/workflows/reproduce.yml).
+
+```sh
+node --test test/*.test.mjs
+node research/reproduce.mjs
+node research/figures.mjs
+python3 research/oracle.py
+node research/check-docs.mjs
+```
+
+* **Protocol.** State the invariant and trust assumptions. Version changes to the profile and include independent vectors. Keep prior fixtures intact.
+* **Metrics.** Define the population, observation window, units, cash flows, estimand and failure modes. Rerun the [notebook](research/replication.ipynb) when the analysis changes.
+* **Figures.** Run `node research/figures.mjs --write` only to regenerate intended changes. Review the CSV and SVG diffs together.
+* **Timing.** Store new samples separately from the reference run. Include the machine, runtime, repeat count, units and exactly what the timer covers.
+* **Documentation.** If the demo changes, explain why the result changed before updating the expected JSON. The [walkthrough check](research/check-docs.mjs) uses fresh keys and compares stable output fields.
+
+Use synthetic data only. Keep private keys, witness databases, prompts, provider logs, tokens and real account identifiers outside the repository. The public derivation of the v0.1 fixture keys is deliberate.
+
+See the [open research questions](docs/plan.md). Contributions are under the [MIT license](LICENSE).

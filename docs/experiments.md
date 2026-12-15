@@ -30,10 +30,10 @@ The renderer is self-contained SVG. Continuous integration recomputes determinis
 
 A useful invariant for fixed deletion count $k$ is that each slot appears in exactly $\binom{n-1}{k}$ remaining sets. Therefore, for additive slot cash flows $x_i$,
 
-$$
+```math
 \frac{1}{\binom{n}{k}}\sum_{|S|=n-k}\sum_{i\in S}x_i =
 \frac{n-k}{n}\sum_i x_i.
-$$
+```
 
 This describes uniform random selection conditional on $k$. An adversary can instead target the upper envelope by deleting the worst slots. At $k=1$ the mean retained sum is about −5.59 USD while the maximum is +1.03 USD.
 
@@ -52,20 +52,20 @@ The [Python notebook](../research/replication.ipynb) computes all sums by the re
 
 ## Quorum intersection
 
-[Figure 3](figures/quorum.svg) counts pairs of quorums whose intersection contains no honest observer. Let $A,B$ be an ordered pair of size-$q$ subsets of $n$ keys and let $F$ denote a fault set of size $b$. With $r=|A\cap B|$, a contradiction is combinatorially possible if $A\cap B\subseteq F$. Choose $A$, choose its $r$ shared members, choose the remaining members of $B$ from outside $A$, then choose the extra faults.
+[Figure 3](figures/quorum.svg) counts pairs of quorums whose intersection contains no honest observer. Let $A,B$ be an ordered pair of subsets with $q$ of the $n$ keys each and let $F$ denote a fault set of size $b$. With $r=|A\cap B|$, a contradiction is combinatorially possible if $A\cap B\subseteq F$. Choose $A$, choose its $r$ shared members, choose the remaining members of $B$ from outside $A$, then choose the extra faults.
 
-$$
+```math
 C(n,q,f)=\binom{n}{q}
 \sum_{b=0}^{f}\sum_{r=0}^{\min(q,b)}
 \binom{q}{r}\binom{n-q}{q-r}\binom{n-r}{b-r}.
-$$
+```
 
 Terms with more requested members than available are zero. The full denominator is $\binom{n}{q}^2\sum_{b=0}^{f}\binom{n}{b}$. With a single possible fault the numerator simplifies to
 
-$$
+```math
 C(n,q,1)=\binom{n}{q}
 \left[(n+1)\binom{n-q}{q}+q\binom{n-q}{q-1}\right].
-$$
+```
 
 For $n=4,q=2$ the two terms contribute 30 and 24, respectively. For $n=4,q=3$ both vanish. The [finite enumerator](../research/quorum.mjs) exhausts all masks up to eight voters in this sweep. The tests compare the closed form against each of 35 roster and threshold pairs. The implementation of the actual observer protocol remains fixed at three of four.
 

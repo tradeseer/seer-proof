@@ -21,4 +21,4 @@ jobs:
       - run: node research/reproduce.mjs
       - run: node research/figures.mjs
       - run: python3 research/oracle.py
-      - run: node research/witness-demo.mjs
+      - run: node research/check-docs.mjs

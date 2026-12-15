@@ -33,7 +33,7 @@ A publisher can withhold an entire bundle, force missing observations or bypass 
 
 ## A limit on completeness
 
-Let $U$ be the set of real actions and $f$ the observation function. Suppose that a hidden action $a$ outside the gateway leaves $f(U)=f(U\cup\{a\})$. Any verifier given only $f$, its signatures and commitments has identical input distributions in both worlds. It cannot distinguish them above chance under equal priors. Hashing or proving a predicate over $f$ preserves this ambiguity. A second observation source must distinguish those worlds before a stronger claim becomes possible.
+Let $U$ be the set of real actions and $f$ the observation function. Suppose that a hidden action $a$ outside the gateway leaves $f(U)=f(U\cup\lbrace a\rbrace)$. Any verifier given only $f$, its signatures and commitments has identical input distributions in both worlds. It cannot distinguish them above chance under equal priors. Hashing or proving a predicate over $f$ preserves this ambiguity. A second observation source must distinguish those worlds before a stronger claim becomes possible.
 
 Within one registered epoch, an accepted bundle has exactly two transitions per opportunity with the required order, salt openings, action domains and time assertions. Given a fixed checkpoint, a distinct accepted transcript must preserve the digest of the seal. Trace the first differing committed object backward from the seal through its market digest and final link. Under the encoding and collision assumptions, this binds every covered row. This is an argument about data binding. It says nothing about off-path events, factual accuracy or policy quality.
 
