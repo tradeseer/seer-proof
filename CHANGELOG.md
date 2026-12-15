@@ -2,7 +2,15 @@
 
 This log tracks changes to the experiments on `main`. The version numbers identify research profiles. Each commit link points to the source used for that result.
 
-## Current walkthrough
+## Terminal recordings
+
+[Watch both commands](docs/demos/) or run them against the synthetic fixtures. The existing commands still emit JSON by default.
+
+* `node research/witness-demo.mjs --live` prints each verified certificate and challenges the original and reissued entries with the same receipt.
+* `node research/omissions.mjs --omit 3` checks a record with one slot missing. Choose any slot from 1 to 12.
+* `node research/omissions.mjs --summary` counts all 4,095 selections and shows how many pass.
+
+## Reproducible walkthrough · [0b3b5c7](https://github.com/tradeseer/seer-proof/commit/0b3b5c7)
 
 The [quickstart](README.md#catch-a-rewrite) now puts the original and reissued records side by side. [One certificate](docs/witnessing.md#2-hold-the-receipt-fixed) matches the original entry and contradicts the replacement. Try both before accepting a score.
 

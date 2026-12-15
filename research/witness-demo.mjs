@@ -12,6 +12,10 @@ import assert from 'node:assert/strict'
 import { issue, pack, scenario } from './fixture.mjs'
 import { inspectEpoch } from '../src/verify.mjs'
 import { audit, inventory, verifyDelivery, challenge } from '../witness/policy.mjs'
+import { heading, muted, receipt, comparison } from './terminal.mjs'
+
+const live = process.argv[2] === '--live'
+const outputDir = process.argv[live ? 3 : 2]
 
 async function start(dir, children) {
   const script = fileURLToPath(new URL('../witness/worker.mjs', import.meta.url))
@@ -65,13 +69,20 @@ try {
   const hidden = issue(alt)
   const alternate = open(hidden)
 
+  if (live) {
+    console.log(heading('  SEER PROOF') + muted('  /  synthetic replay'))
+    console.log('  ' + peers.length + ' local observers enrolled')
+    console.log()
+    console.log(heading('  ID  DECISION  DIGEST        CERT'))
+  }
   const certificates = []
   for (const [seq, event] of events.entries()) {
     await wait(offsets[seq] + 0.1)
     const replies = await send({op:'observe', event})
     const votes = replies.map((vote,i) => ({pub:peers[i].pub, ...vote}))
     const certificate = {event, votes:votes.slice(0,3)}
-    verifyDelivery(config, certificate)
+    const proof = verifyDelivery(config, certificate)
+    if (live) receipt(proof, d.rows[seq].action)
     certificates.push(certificate)
   }
   const certificate = certificates[2]
@@ -90,15 +101,23 @@ try {
   assert.equal(result.status, 'WITNESSED_PAPER')
   assert.throws(() => evaluate(hidden, 4), /OBSERVATION_MISMATCH/)
   assert.throws(() => evaluate(original, 2), /QUORUM/)
-  if (process.argv[2]) {
-    const out = process.argv[2]
+  if (outputDir) {
+    const out = outputDir
     mkdirSync(out, {mode:0o700})
     for (const [name, obj] of Object.entries({
       config, logs, certificate, unsealed:evidence, epoch:original.bundle, pins:original.pins,
       alternate:hidden.bundle, alternatePins:hidden.pins
     })) writeFileSync(join(out,name+'.json'),pack(obj), {flag:'wx'})
   }
-  console.log(JSON.stringify({
+  if (live) {
+    const match = challenge(config, certificate, pack(original.bundle), pack(original.pins))
+    assert.equal(match.status, 'MATCH')
+    comparison({
+      original: result.report.net.agent, reissued: alternate.report.net.agent,
+      before: d.rows[disputed.seq].action, after: alt.rows[disputed.seq].action,
+      match, dispute: disputed, refused: refused.length
+    })
+  } else console.log(JSON.stringify({
     workers: peers.length, uniqueKeys: new Set(config.observers).size,
     decisions: events.length, originalMicroUSD: result.report.net.agent,
     operatorOnlyWithSubstitutedPinsMicroUSD: alternate.report.net.agent,

@@ -2,8 +2,17 @@ import { fileURLToPath } from 'node:url'
 import { readFileSync } from 'node:fs'
 import { verifyEpoch } from '../src/verify.mjs'
 import { pack, issue, scenario } from './fixture.mjs'
+import { heading, gold, mint, coral, muted, usd } from './terminal.mjs'
 
 const read = file => readFileSync(new URL('../examples/' + file, import.meta.url))
+
+function subset(data, keep) {
+  return {
+    ...data,
+    rows: data.rows.filter((_, i) => keep(Math.floor(i / 2))),
+    tape: data.tape.filter((_, i) => keep(i))
+  }
+}
 
 export function experiment() {
   const bundle = read('epoch.json')
@@ -29,13 +38,8 @@ export function experiment() {
     }
     if (net > best) best = net
     if (net < worst) worst = net
-    const subset = {
-      ...data,
-      rows: data.rows.filter((_, i) => keep(Math.floor(i / 2))),
-      tape: data.tape.filter((_, i) => keep(i))
-    }
     try {
-      verifyEpoch(pack(subset), pins)
+      verifyEpoch(pack(subset(data, keep)), pins)
       accepted++
       if (mask !== 2 ** n - 1) acceptedTrimmed++
     } catch (error) {
@@ -70,6 +74,45 @@ export function experiment() {
   }
 }
 
+function omit(label) {
+  const bundle = read('epoch.json')
+  const pins = read('pins.json')
+  const report = verifyEpoch(bundle, pins)
+  const slot = report.slots.find(s => String(s.i + 1) === label)
+  if (!slot) {
+    console.error('Expected a slot number from 1 to ' + report.opportunities)
+    process.exitCode = 2
+    return
+  }
+  const changed = subset(JSON.parse(bundle), i => i !== slot.i)
+  const selected = BigInt(report.net.agent) - BigInt(slot.agent)
+  console.log(heading('  SEER PROOF') + muted('  /  synthetic replay'))
+  console.log('  All slots             ' + usd(report.net.agent) + ' USD')
+  console.log('  Without slot ' + gold(label.padEnd(2)) + '       ' + usd(selected) + ' USD')
+  try {
+    verifyEpoch(pack(changed), pins)
+  } catch (error) {
+    if (error.message !== 'ROW_COUNT') throw error
+    console.log(coral('  REJECTED') + '   ' + changed.tape.length + '/' + report.opportunities +
+      ' slots   ' + muted(error.message))
+    console.log()
+    return
+  }
+  throw Error('Shortened record unexpectedly accepted')
+}
+
+function summary() {
+  const result = experiment()
+  const count = n => n.toLocaleString('en-US').padStart(6)
+  console.log(heading('  ALL NONEMPTY SUBSETS'))
+  console.log('  Records checked         ' + count(result.nonemptySubsets))
+  console.log('  Profitable              ' + gold(count(result.profitableSubsets)))
+  console.log('  Accepted                ' + mint(count(result.accepted)))
+  console.log('  Accepted after deletion ' + mint(count(result.acceptedTrimmed)))
+}
+
 if (import.meta.main || process.argv[1] === fileURLToPath(import.meta.url)) {
-  console.log(JSON.stringify(experiment(), null, 2))
+  if (process.argv[2] === '--omit') omit(process.argv[3])
+  else if (process.argv[2] === '--summary') summary()
+  else console.log(JSON.stringify(experiment(), null, 2))
 }

@@ -5,11 +5,32 @@
 Seer Proof is an offline verifier for financial agent decisions. It lets you replay a signed record, challenge a rewritten decision and measure how much the omission changes the result.
 
 [![Reproduce](https://github.com/tradeseer/seer-proof/actions/workflows/reproduce.yml/badge.svg)](https://github.com/tradeseer/seer-proof/actions/workflows/reproduce.yml)
-[Notebook](research/replication.ipynb) · [Data](research/data/) · [Protocol](docs/witnessing.md) · [Benchmarks](#how-much-does-verification-cost) · [Changes](CHANGELOG.md)
+[Terminal demos](docs/demos/) · [Notebook](research/replication.ipynb) · [Data](research/data/) · [Protocol](docs/witnessing.md) · [Benchmarks](#how-much-does-verification-cost) · [Changes](CHANGELOG.md)
 
 ## Catch a rewrite
 
 A financial agent loses **4.2500 USD** across two synthetic trades. The operator replaces the losing entry with a timeout, signs the history again and supplies a new checkpoint. The same verifier now reports a **2.8735 USD profit**.
+
+<p align="center">
+  <img src="docs/demos/witness.gif" width="558" alt="Four local observers register. Each decision gets a three-signature certificate. At message 02 the same receipt matches the original long and contradicts the replacement timeout. All four observers refuse the rewrite.">
+</p>
+
+Both records pass the base check when the operator supplies the reference hashes. **Three receipts saved before the rewrite expose the difference.**
+
+Use Node.js 22.13 or later. CI tests Node 22 and 24. After cloning, the demo runs offline without dependencies or credentials.
+
+```sh
+git clone https://github.com/tradeseer/seer-proof.git
+cd seer-proof
+node research/witness-demo.mjs --live
+```
+
+Watch message `02`. The sender retains three signatures on the second entry. The receipt matches the original `LONG` and contradicts the reissued `TIMEOUT`. All four observers refuse to seal the rewrite.
+
+[Open the GIF](docs/demos/witness.gif) · [Run the dispute step by step](docs/witnessing.md#try-a-concrete-dispute) · [Record it yourself](docs/demos/)
+
+<details>
+<summary>Trade breakdown and JSON output, checked in CI</summary>
 
 | USD | Original | Reissued |
 | --- | ---: | ---: |
@@ -17,20 +38,11 @@ A financial agent loses **4.2500 USD** across two synthetic trades. The operator
 | Trade 2 | −7.1235 | Timeout |
 | **Net** | **−4.2500** | **+2.8735** |
 
-Both records pass when the operator supplies the reference hashes. **Three receipts saved before the rewrite expose the difference.**
-
-Use Node.js 22.13 or later. CI tests Node 22 and 24. After cloning, the demo runs offline without dependencies or credentials.
+Omit `--live` for machine-readable output. The transcript starts at zero and records an entry and a review per trade. Index 2 is the second entry.
 
 ```sh
-git clone https://github.com/tradeseer/seer-proof.git
-cd seer-proof
 node research/witness-demo.mjs
 ```
-
-Look for `"deliveryChallenge": "CONTRADICTION"` and `"disputedIndex": 2`. The transcript starts at zero and records an entry and a review per trade. Index 2 is the second entry. All four observers refuse to sign the replacement.
-
-<details>
-<summary>Expected output, checked in CI</summary>
 
 The demo uses fresh keys and takes about nine seconds locally. Node may print a SQLite warning on stderr. One USD equals 1,000,000 microUSD.
 
@@ -51,7 +63,7 @@ The demo uses fresh keys and takes about nine seconds locally. Node may print a 
 }
 ```
 
-[Run both sides of the dispute](docs/witnessing.md#try-a-concrete-dispute) · [Read the demo](research/witness-demo.mjs) · [Check the transcript](research/check-docs.mjs)
+[Read the demo](research/witness-demo.mjs) · [Check the transcript](research/check-docs.mjs)
 
 </details>
 
@@ -66,9 +78,23 @@ Now take a separate experiment with **12 opportunities** registered in advance. 
 
 [All 4,095 subsets](research/data/masks.csv) · [Deletion bounds](research/data/sensitivity.csv) · [Plot source](research/plots.mjs)
 
+<details>
+<summary>Watch the verifier reject a missing trade and check all 4,095 subsets</summary>
+
+<p align="center">
+  <img src="docs/demos/omissions.gif" width="558" alt="Omitting slot 3 turns a loss into a profit. The verifier rejects the shortened record. Only the full record passes out of 4,095 selections.">
+</p>
+
 ```sh
-node research/omissions.mjs
+node research/omissions.mjs --omit 3
+node research/omissions.mjs --summary
 ```
+
+Choose any slot from 1 to 12. The first command shows the selected total, then checks the shortened record against the original registration. The second runs the full enumeration. Run `node research/omissions.mjs` for JSON.
+
+[Open the GIF](docs/demos/omissions.gif) · [Recording script](docs/demos/omissions.tape)
+
+</details>
 
 * **Delete rows.** Of 4,095 nonempty subsets, 1,192 show a profit. Three flat slots give each profitable trade set eight representations, leaving 149 distinct profitable trade sets. The registered count rejects all 4,094 shortened records.
 * **Rewrite rows.** A second, fully signed 12-slot history keeps the count and registration intact. It reports **+7.9205 USD** with its own checkpoint. A verifier holding the original checkpoint rejects it.
