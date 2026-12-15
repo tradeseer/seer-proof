@@ -11,10 +11,11 @@ Seer Proof is an offline verifier for financial agent decisions. It lets you rep
 
 A financial agent loses **4.2500 USD** across two synthetic trades. The operator replaces the losing entry with a timeout, signs the history again and supplies a new checkpoint. The same verifier now reports a **2.8735 USD profit**.
 
-| Signed record | First trade | Second trade | Net USD |
-| --- | ---: | ---: | ---: |
-| Original | +2.8735 | −7.1235 | **−4.2500** |
-| Reissued | +2.8735 | Timeout | **+2.8735** |
+| USD | Original | Reissued |
+| --- | ---: | ---: |
+| Trade 1 | +2.8735 | +2.8735 |
+| Trade 2 | −7.1235 | Timeout |
+| **Net** | **−4.2500** | **+2.8735** |
 
 Both records pass when the operator supplies the reference hashes. **Three receipts saved before the rewrite expose the difference.**
 
