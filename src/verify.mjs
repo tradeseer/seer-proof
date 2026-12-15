@@ -1,7 +1,7 @@
 import { authenticate, check, hash, hex, parse, publicKey } from './encoding.mjs'
 import { summarize } from './economics.mjs'
 
-function exact(obj, names) {
+export function exact(obj, names) {
   check(obj && Object.getPrototypeOf(obj) === Object.prototype &&
     Object.keys(obj).sort().join('\0') === names.split(' ').sort().join('\0'), 'SCHEMA')
 }
@@ -10,7 +10,7 @@ function integer(n, low, high) {
   check(Number.isSafeInteger(n) && n >= low && n <= high, 'RANGE')
 }
 
-function validatePlan(p) {
+export function validatePlan(p) {
   exact(p, 'version experiment instrument policy agent witness market start step count units feeBps')
   check(p.version === 'synthetic-paper-v1', 'VERSION')
   for (const id of [p.experiment, p.instrument]) {
@@ -43,6 +43,7 @@ function validateTape(tape, p) {
 
 function verifyDecisions(rows, p, id, keys) {
   check(Array.isArray(rows) && rows.length === 2 * p.count, 'ROW_COUNT')
+  const events = []
   let prev = id
   for (const [seq, row] of rows.entries()) {
     const slot = Math.floor(seq / 2)
@@ -59,6 +60,7 @@ function verifyDecisions(rows, p, id, keys) {
     if (action === 'timeout' || action === 'flat') {
       exact(row, 'action seen witnessSig')
       check(seen === cutoff, 'TIMEOUT_CLOCK')
+      events.push(null)
       body = { ...header, action, seen }
     } else {
       exact(row, 'action context salt seen agentSig witnessSig')
@@ -67,17 +69,23 @@ function verifyDecisions(rows, p, id, keys) {
         ...header, action, context: hex(row.context, 32), salt: hex(row.salt, 32)
       })
       authenticate(keys.agent, 'agent', { ...header, commitment }, row.agentSig)
+      events.push({ ...header, commitment, agentSig: row.agentSig })
       body = { ...header, commitment, agentSig: row.agentSig, seen }
     }
     authenticate(keys.witness, 'receipt', body, row.witnessSig)
     prev = hash('link', { body, witnessSig: row.witnessSig })
   }
-  return prev
+  return { last: prev, events }
 }
 
 // The two pins must be obtained independently of the untrusted bundle.
 // Public example pins are test vectors only. They convey no real-world trust.
 export function verifyEpoch(bundleBytes, pinsBytes) {
+  return inspectEpoch(bundleBytes, pinsBytes).report
+}
+
+// Returns the signed envelopes reconstructed from the disclosed openings.
+export function inspectEpoch(bundleBytes, pinsBytes) {
   const b = parse(bundleBytes)
   const pins = parse(pinsBytes)
   exact(pins, 'registration checkpoint')
@@ -85,7 +93,7 @@ export function verifyEpoch(bundleBytes, pinsBytes) {
   const id = hash('plan', b.plan)
   check(id === hex(pins.registration, 32), 'REGISTRATION')
   const keys = validatePlan(b.plan)
-  const last = verifyDecisions(b.rows, b.plan, id, keys)
+  const { last, events } = verifyDecisions(b.rows, b.plan, id, keys)
   validateTape(b.tape, b.plan)
   const prices = hash('tape', { id, tape: b.tape })
   authenticate(keys.market, 'market', { id, prices }, b.marketSig)
@@ -93,5 +101,6 @@ export function verifyEpoch(bundleBytes, pinsBytes) {
   authenticate(keys.witness, 'seal', seal, b.sealSig)
   const checkpoint = hash('checkpoint', { seal, sealSig: b.sealSig })
   check(checkpoint === hex(pins.checkpoint, 32), 'CHECKPOINT')
-  return { registration: id, checkpoint, ...summarize(b.rows, b.tape, b.plan) }
+  const report = { registration: id, checkpoint, ...summarize(b.rows, b.tape, b.plan) }
+  return { report, events }
 }

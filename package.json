@@ -1,14 +1,16 @@
 {
   "name": "seer-proof",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Reproducible, denominator-aware evaluation of financial agent decisions",
   "private": true,
   "license": "MIT",
   "type": "module",
-  "engines": {"node": ">=22"},
+  "engines": {"node": ">=22.13.0"},
   "scripts": {
     "test": "node --test test/*.test.mjs",
     "demo": "node src/cli.mjs examples/epoch.json examples/pins.json",
+    "witness": "node research/witness-demo.mjs",
+    "quorum": "node research/quorum.mjs",
     "experiment": "node research/omissions.mjs",
     "reproduce": "node research/reproduce.mjs"
   }

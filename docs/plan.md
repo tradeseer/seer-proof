@@ -1,6 +1,6 @@
 # Research plan | From a reproducible counterexample to prospective evidence
 
-The engineering decision is whether an external researcher could falsify the contribution claimed for a financial agent. We will treat a reproducible negative result as a deliverable. The first milestone runs locally. All subsequent stages are proposals.
+The engineering decision is whether an external researcher could falsify the contribution claimed for a financial agent. We will treat a reproducible negative result as a deliverable. M0 and the local witness experiment in M1 run offline. Cross-operator deployment and subsequent stages are proposals.
 
 ## M0. Released reference experiment
 
@@ -11,6 +11,8 @@ The fixture has 12 exogenous slots with equal trade sizes, an adverse move, a re
 Acceptance requires byte-identical regeneration, independently matched integer cash flows, rejection of every proper nonempty order-preserving subset under the fixed plan, rejection of a re-signed fork with the original pins and successful reproduction of the fork when the observer trusts substituted pins. Failure of any property blocks this release. These checks do not certify live timing.
 
 ## M1. Independent witnessing and experimental registration
+
+**Local result.** The [v0.2 experiment](witnessing.md) exercises four separate processes, a three-vote delivery certificate, durable locks, a score-withholding path and an independently checkable contradiction. A common host and simulated producer remain in the trust boundary. The following field criteria are outstanding.
 
 **Hypothesis.** Independent observers can enumerate a useful opportunity set without dictating how a financial agent reasons.
 
@@ -50,6 +52,8 @@ Tool use is post-treatment. Conditioning on calls made would reintroduce selecti
 For observational follow-up, require logged behavior propensities, overlap diagnostics and sensitivity to hidden confounding. Estimated weights $w_i$ give $ESS=(\sum w_i)^2/\sum w_i^2$. A deterministic behavior policy may have zero support for alternatives. Doubly robust estimation cannot create that support. See [the methods survey](research.md).
 
 ## M4. Confidential verification only if justified
+
+See the [algorithm survey, range budgets and stop criteria](zk.md).
 
 First demonstrate that at least one relying party needs a metric and cannot disclose the raw path. Benchmark a zkVM executing the public replay against an attested execution environment and a fully disclosed verifier. Measure proving time, peak memory, verification cost, leakage and trust assumptions on identical transcripts. Require public binding to program identity, mode, enrollment, count, cohort, tape digest and released predicate. Enforce signed range checks and ceiling division in the guest. Differential-test against the integer oracle and malformed vectors. Try reconstructing private decisions through overlapping reports.
 

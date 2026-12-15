@@ -4,8 +4,8 @@ The most useful contribution is a small counterexample that changes a conclusion
 
 1. State the claimed invariant and the weakest trust assumptions required to break it.
 2. Add a synthetic fixture and a deterministic regression case. Include one valid neighboring case.
-3. Run `node --test test/*.test.mjs`, `node research/reproduce.mjs` and `python3 research/oracle.py` from the repository root.
+3. Run `node --test test/*.test.mjs`, `node research/reproduce.mjs` `node research/witness-demo.mjs`, `node research/quorum.mjs`, `node research/ranges.mjs` and `python3 research/oracle.py` from the repository root.
 4. For a protocol change, version the profile and include independent vectors. Do not rewrite published fixtures in place. For new metrics, define the population, time boundary, cash-flow conventions, units, estimand and failure modes.
-5. Keep examples synthetic and free of proprietary prompts, API tokens, private keys, provider logs and real account identifiers. The demonstration key derivation is intentionally public.
+5. Keep examples synthetic and free of proprietary prompts, API tokens, private keys, provider logs and real account identifiers. The v0.1 fixture key derivation is intentionally public. Keep observer databases and their fresh private keys outside the repository.
 
 Relevant open questions include how to enumerate adaptive triggers, how to detect withheld runs, and when aggregate venue data can identify path-dependent metrics. Contributions are under the [MIT license](LICENSE). See [security reporting](SECURITY.md) for sensitive findings.

@@ -2,9 +2,24 @@
 
 **How much of a financial agent's reported performance survives when every scheduled decision has to count?**
 
-An open research prototype for verifying a fixed evaluation cohort and measuring how selective disclosure changes the answer. Runs offline with Node.js 22+ and no third-party packages. MIT licensed.
+An open research prototype for verifying a fixed evaluation cohort and measuring how selective disclosure changes the answer. Runs offline with Node.js 22.13+ (tested on 22 and 24) and no third-party packages. MIT licensed.
 
-### One omission reverses the conclusion
+### v0.2 | Can an operator erase a losing decision?
+
+```sh
+node research/witness-demo.mjs
+node research/quorum.mjs
+```
+
+Four local processes each generate an Ed25519 key and maintain their own SQLite journal. An operator attempts to replace a losing entry with a timeout, rebuilding the original signed history and its reference hashes. The rewritten result moves from **−$4.2500 to +$2.8735**. Three independently retained receipts identify the contradiction at index 2. All four observers refuse to seal the rewrite.
+
+The new [witness verifier](witness/cli.mjs) requires three complete, matching journals. A missed active decision withholds the score. A standalone [challenge](witness/challenge.mjs) can demonstrate substitution even if the publisher never obtains a final seal. The original CLI below only checks the base transcript against supplied pins.
+
+**Scope.** The demonstration uses real local clocks, fresh signing keys and synthetic decisions. Independent processes on a single host share an administrator. The guarantee requires an externally pinned cohort, independent capture before disclosure and at most one equivocating observer. Off-path trades and entirely unregistered runs remain outside coverage.
+
+[Run the dispute](docs/witnessing.md) · [Read the security assumptions](SECURITY.md) · [Explore ZK algorithms and integer constraints](docs/zk.md)
+
+### v0.1 | One omission reverses the conclusion
 
 A scripted financial agent has 12 scheduled opportunities, 9 trades, 2 explicit passes and 1 missed entry. Its synthetic net P&L is **−$6.0935**. Drop a single loss and the same record can show **+$1.0300**. Its early exits save **$5.9900** versus holding the same entries. Omit one different observation and that benefit becomes **−$2.0080**.
 
@@ -43,13 +58,15 @@ The last command is an optional independent cash-flow calculation using Python 3
 | Short every opportunity | +27.5985 |
 | Best selectively disclosed subset | +9.5210 |
 
-Every dollar amount describes a constructed paper example. The example uses publicly derivable signing keys and simulated clocks. The entire transcript is disclosed. There is no live venue integration, private inference, zero-knowledge proof, certified return or finding of persistent skill. Never treat a green result on publisher-supplied pins as independent attestation.
+Every dollar amount describes a constructed paper example. The original v0.1 fixture uses publicly derivable signing keys and simulated clocks. The entire transcript is disclosed. There is no live venue integration, private inference, zero-knowledge proof, certified return or finding of persistent skill. Never treat a green result on publisher-supplied pins as independent attestation.
 
 ### Research and specification
 
 | Document | Question |
 | --- | --- |
 | [Research survey](docs/research.md) | Which claims are already addressed in cryptography, financial econometrics and ML? |
+| [Witness overlay v0.2](docs/witnessing.md) | How can a sender demonstrate selective omission independently? |
+| [ZK design study](docs/zk.md) | How would folding, lookup arguments or a zkVM bind the same evidence? |
 | [Protocol v0.1](docs/protocol.md) | What exact bytes, signatures, state transitions and trust anchors are checked? |
 | [Financial methods](docs/methods.md) | How are costs, abstention, direction, exits and selection sensitivity measured? |
 | [Threat model](SECURITY.md) | What can an operator still hide? |

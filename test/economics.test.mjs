@@ -90,3 +90,22 @@ test('tight sensitivity bounds match independent enumeration at every deletion c
     }
   }
 })
+
+test('integer envelope for future constrained replay covers extreme cash flows', async () => {
+  const {ranges} = await import('../research/ranges.mjs')
+  const b = ranges()
+  assert.equal(b.feeDividend.signedBits,75)
+  assert.equal(b.contrast.signedBits,74)
+  for (const {absBound, signedBits} of Object.values(b)) {
+    assert.ok(BigInt(absBound) < 2n ** BigInt(signedBits-1))
+    assert.ok(signedBits <= 80)
+  }
+  const low = {bid:1,ask:1}
+  const high = {bid:10**12,ask:10**12}
+  for (const open of [low, high]) for (const end of [low, high]) {
+    for (const side of ['long','short']) for (const fundA of [-1e9,1e9]) {
+      const amount = pnl({open,end,fundA,fundB:fundA},side,'hold',{units:1e6,feeBps:10000})
+      assert.ok(amount >= -BigInt(b.slot.absBound) && amount <= BigInt(b.slot.absBound))
+    }
+  }
+})

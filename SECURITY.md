@@ -1,8 +1,16 @@
 # Security and evidence boundaries
 
-This repository is an offline research artifact. All example signing material is publicly derivable. Treat the fixture as untrusted outside reproducibility testing. Never import a wallet, exchange credential, provider key, private model trace or customer record. The example issuer deliberately creates conflicting histories for a negative control.
+This repository is an offline research artifact. The original v0.1 issuer keys are publicly derivable. The v0.2 observers generate fresh disposable keys. Treat the fixture as untrusted outside reproducibility testing. Never import a wallet, exchange credential, provider key, private model trace or customer record. The example issuer deliberately creates conflicting histories for a negative control.
 
-## Trust assumptions
+## Witness overlay v0.2
+
+The [independent witness protocol](docs/witnessing.md) adds four observer processes with one durable vote per index. Three matching votes are required. The verifier trusts an externally provisioned roster, sufficient direct capture, valid role keys and at most one equivocating observer. Neither multiple processes nor unique keys prove administrative independence. For a registered index, an independently retained certificate can expose a substituted decision without access to the publisher’s original pins.
+
+The worker accepts local administrative commands over standard input. Run only on trusted local inputs, in a fresh private directory outside the checkout. The SQLite database includes a disposable unencrypted private key. Never publish it. The example uses an experimental Node SQLite API. A compromised host, restored database, manipulated clock or copied signing identity can defeat a witness. The local demo uses a common host. Its event generator knows the entire synthetic tape in advance.
+
+A publisher can withhold an entire bundle, force missing observations or bypass the registered channel. The inventory can report insufficient evidence when the expected cohort is already known. It cannot discover an unknown cohort. A valid signed pass and an unrelated trade executed elsewhere remain observationally compatible. Neither inference authorship nor completeness across venues follows from this protocol.
+
+## Base profile trust assumptions
 
 * A relying party obtains the expected plan digest before outcomes, tracks the experiment's unique identity, and obtains an independent terminal digest after settlement. If the same publisher supplies these pins together with the data, the result is a consistency check only.
 * The relying party provisions distinct, honestly generated, valid prime-order Ed25519 keys and assigns their roles. The code checks distinct encodings and delegates verification to Node's crypto provider. Separate keys alone do not ensure separate organizations or correct key generation. Malicious key enrollment, revocation and key rotation are outside the profile.
