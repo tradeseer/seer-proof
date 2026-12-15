@@ -1,0 +1,15 @@
+{
+  "nonemptySubsets": 4095,
+  "profitableSubsets": 1192,
+  "distinctProfitableTradeSets": 149,
+  "maxSelectedMicroUSD": "9521000",
+  "minSelectedMicroUSD": "-15614500",
+  "fullMicroUSD": "-6093500",
+  "accepted": 1,
+  "acceptedTrimmed": 0,
+  "alternateHistory": {
+    "sameRegistration": true,
+    "selfSuppliedPinsMicroUSD": "7920500",
+    "rejectedWithOriginalPins": true
+  }
+}

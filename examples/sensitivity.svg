@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="355" viewBox="0 0 900 355" role="img" aria-labelledby="t d">
+<title id="t">How selective disclosure changes the sign</title>
+<desc id="d">With one synthetic slot removed, both net P and L and the effect of early exits can change sign.</desc>
+<rect width="900" height="355" rx="14" fill="#101315"/>
+<g fill="#f3f5f6" font-family="system-ui,sans-serif">
+<text x="34" y="40" font-weight="600" font-size="21">How much can the headline change?</text>
+<text x="34" y="66" fill="#b0bdc6" font-size="14">Range of possible sums after deleting exactly k slots from the same 12-slot synthetic evaluation</text>
+<path d="M170 97V310" stroke="#293137"/>
+<text x="170" y="329" text-anchor="middle" fill="#b0bdc6" font-size="12">-15</text>
+<path d="M270 97V310" stroke="#293137"/>
+<text x="270" y="329" text-anchor="middle" fill="#b0bdc6" font-size="12">-10</text>
+<path d="M370 97V310" stroke="#293137"/>
+<text x="370" y="329" text-anchor="middle" fill="#b0bdc6" font-size="12">-5</text>
+<path d="M470 97V310" stroke="#afb8be"/>
+<text x="470" y="329" text-anchor="middle" fill="#b0bdc6" font-size="12">0</text>
+<path d="M570 97V310" stroke="#293137"/>
+<text x="570" y="329" text-anchor="middle" fill="#b0bdc6" font-size="12">5</text>
+<path d="M670 97V310" stroke="#293137"/>
+<text x="670" y="329" text-anchor="middle" fill="#b0bdc6" font-size="12">10</text>
+<path d="M770 97V310" stroke="#293137"/>
+<text x="770" y="329" text-anchor="middle" fill="#b0bdc6" font-size="12">15</text>
+<text x="34" y="105" font-weight="600" font-size="15">Net P&amp;L</text>
+<text x="34" y="132" font-size="13" fill="#b0bdc6">k = 0</text>
+<path d="M348.13 128H348.13" stroke="#62d8b3" stroke-width="5"/>
+<circle cx="348.13" cy="128" r="5" fill="#62d8b3"/>
+<rect x="356.13" y="118" width="52" height="20" fill="#101315"/>
+<text x="359.13" y="132" text-anchor="start" font-size="13">-6.09</text>
+<text x="34" y="158" font-size="13" fill="#b0bdc6">k = 1</text>
+<path d="M270.55 154H490.6" stroke="#62d8b3" stroke-width="5"/>
+<circle cx="270.55" cy="154" r="5" fill="#62d8b3"/>
+<rect x="210.55" y="144" width="52" height="20" fill="#101315"/>
+<text x="259.55" y="158" text-anchor="end" font-size="13">-9.97</text>
+<circle cx="490.6" cy="154" r="5" fill="#62d8b3"/>
+<rect x="498.6" y="144" width="52" height="20" fill="#101315"/>
+<text x="501.6" y="158" text-anchor="start" font-size="13">+1.03</text>
+<text x="34" y="184" font-size="13" fill="#b0bdc6">k = 2</text>
+<path d="M213.08 180H553.09" stroke="#62d8b3" stroke-width="5"/>
+<circle cx="213.08" cy="180" r="5" fill="#62d8b3"/>
+<rect x="153.08" y="170" width="52" height="20" fill="#101315"/>
+<text x="202.08" y="184" text-anchor="end" font-size="13">-12.85</text>
+<circle cx="553.09" cy="180" r="5" fill="#62d8b3"/>
+<rect x="561.09" y="170" width="52" height="20" fill="#101315"/>
+<text x="564.09" y="184" text-anchor="start" font-size="13">+4.15</text>
+<text x="34" y="222" font-weight="600" font-size="15">Exit effect</text>
+<text x="34" y="249" font-size="13" fill="#b0bdc6">k = 0</text>
+<path d="M589.8 245H589.8" stroke="#97b9ff" stroke-width="5"/>
+<circle cx="589.8" cy="245" r="5" fill="#97b9ff"/>
+<rect x="597.8" y="235" width="52" height="20" fill="#101315"/>
+<text x="600.8" y="249" text-anchor="start" font-size="13">+5.99</text>
+<text x="34" y="275" font-size="13" fill="#b0bdc6">k = 1</text>
+<path d="M429.84 271H749.92" stroke="#97b9ff" stroke-width="5"/>
+<circle cx="429.84" cy="271" r="5" fill="#97b9ff"/>
+<rect x="369.84" y="261" width="52" height="20" fill="#101315"/>
+<text x="418.84" y="275" text-anchor="end" font-size="13">-2.01</text>
+<circle cx="749.92" cy="271" r="5" fill="#97b9ff"/>
+<rect x="757.92" y="261" width="52" height="20" fill="#101315"/>
+<text x="760.92" y="275" text-anchor="start" font-size="13">+14.00</text>
+<text x="34" y="301" font-size="13" fill="#b0bdc6">k = 2</text>
+<path d="M329.85 297H749.92" stroke="#97b9ff" stroke-width="5"/>
+<circle cx="329.85" cy="297" r="5" fill="#97b9ff"/>
+<rect x="269.85" y="287" width="52" height="20" fill="#101315"/>
+<text x="318.85" y="301" text-anchor="end" font-size="13">-7.01</text>
+<circle cx="749.92" cy="297" r="5" fill="#97b9ff"/>
+<rect x="757.92" y="287" width="52" height="20" fill="#101315"/>
+<text x="760.92" y="301" text-anchor="start" font-size="13">+14.00</text>
+<text x="840" y="329" font-size="13">USD</text>
+</g>
+</svg>
