@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="454" viewBox="0 0 1000 454" role="img" aria-labelledby="title desc">
+<title id="title">A 64-bit accumulator is too narrow</title>
+<desc id="desc">Conservative signed widths at the current input limits. The final column shows the slack to 80 bits.</desc>
+<rect x="0" y="0" width="1000" height="454" rx="16" fill="#0d121b"/>
+<text x="38" y="39" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="start" font-weight="600" fill="#58e2c2">FIG. 05   /   INTEGER SOUNDNESS</text>
+<text x="962" y="39" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="600" fill="#818ea3">SEER PROOF</text>
+<text x="38" y="83" font-family="system-ui,Arial,sans-serif" font-size="29" text-anchor="start" font-weight="650" fill="#f2f5f9">A 64-bit accumulator is too narrow</text>
+<text x="38" y="115" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#a5afc0">Conservative signed widths at the current input limits. The final column shows the slack to 80 bits.</text>
+<text x="282" y="159" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="500" fill="#a5afc0">0</text>
+<path d="M282 170 L282 424" stroke="#293241" stroke-width="1"/>
+<text x="400.8" y="159" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="500" fill="#a5afc0">16</text>
+<path d="M400.8 170 L400.8 424" stroke="#293241" stroke-width="1"/>
+<text x="519.6" y="159" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="500" fill="#a5afc0">32</text>
+<path d="M519.6 170 L519.6 424" stroke="#293241" stroke-width="1"/>
+<text x="638.4" y="159" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="500" fill="#a5afc0">48</text>
+<path d="M638.4 170 L638.4 424" stroke="#293241" stroke-width="1"/>
+<text x="757.2" y="159" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="500" fill="#ffd486">64</text>
+<path d="M757.2 170 L757.2 424" stroke="#293241" stroke-width="1"/>
+<text x="876" y="159" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="500" fill="#a5afc0">80</text>
+<path d="M876 170 L876 424" stroke="#293241" stroke-width="1"/>
+<text x="958" y="159" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" text-anchor="end" font-weight="600" fill="#818ea3">FREE</text>
+<text x="40" y="194" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#f2f5f9">Leg notional</text>
+<rect x="282" y="178" width="594" height="20" rx="3" fill="#293241"/>
+<rect x="282" y="178" width="452.93" height="20" rx="3" fill="#58e2c2"/>
+<text x="725.93" y="193" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="700" fill="#0d121b">61</text>
+<text x="958" y="193" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" text-anchor="end" font-weight="500" fill="#a5afc0">19</text>
+<text x="40" y="231" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#f2f5f9">Fee dividend</text>
+<rect x="282" y="215" width="594" height="20" rx="3" fill="#293241"/>
+<rect x="282" y="215" width="556.88" height="20" rx="3" fill="#9eafff"/>
+<text x="829.88" y="230" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="700" fill="#0d121b">75</text>
+<text x="958" y="230" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" text-anchor="end" font-weight="500" fill="#a5afc0">5</text>
+<text x="40" y="268" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#f2f5f9">Fee per leg</text>
+<rect x="282" y="252" width="594" height="20" rx="3" fill="#293241"/>
+<rect x="282" y="252" width="452.93" height="20" rx="3" fill="#58e2c2"/>
+<text x="725.93" y="267" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="700" fill="#0d121b">61</text>
+<text x="958" y="267" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" text-anchor="end" font-weight="500" fill="#a5afc0">19</text>
+<text x="40" y="305" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#f2f5f9">Single slot</text>
+<rect x="282" y="289" width="594" height="20" rx="3" fill="#293241"/>
+<rect x="282" y="289" width="467.78" height="20" rx="3" fill="#58e2c2"/>
+<text x="740.78" y="304" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="700" fill="#0d121b">63</text>
+<text x="958" y="304" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" text-anchor="end" font-weight="500" fill="#a5afc0">17</text>
+<text x="40" y="342" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#f2f5f9">Cumulative path</text>
+<rect x="282" y="326" width="594" height="20" rx="3" fill="#293241"/>
+<rect x="282" y="326" width="542.03" height="20" rx="3" fill="#9eafff"/>
+<text x="815.03" y="341" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="700" fill="#0d121b">73</text>
+<text x="958" y="341" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" text-anchor="end" font-weight="500" fill="#a5afc0">7</text>
+<text x="40" y="379" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#f2f5f9">Pairwise contrast</text>
+<rect x="282" y="363" width="594" height="20" rx="3" fill="#293241"/>
+<rect x="282" y="363" width="549.45" height="20" rx="3" fill="#9eafff"/>
+<text x="822.45" y="378" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="700" fill="#0d121b">74</text>
+<text x="958" y="378" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" text-anchor="end" font-weight="500" fill="#a5afc0">6</text>
+<text x="40" y="416" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#f2f5f9">Three contrast terms</text>
+<rect x="282" y="400" width="594" height="20" rx="3" fill="#293241"/>
+<rect x="282" y="400" width="556.88" height="20" rx="3" fill="#9eafff"/>
+<text x="829.88" y="415" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="700" fill="#0d121b">75</text>
+<text x="958" y="415" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" text-anchor="end" font-weight="500" fill="#a5afc0">5</text>
+<path d="M757.2 170 L757.2 424" stroke="#ffd486" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

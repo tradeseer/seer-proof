@@ -1,0 +1,1064 @@
+{
+  "node": "v22.23.4",
+  "openssl": "3.5.9",
+  "platform": "darwin",
+  "arch": "arm64",
+  "cpu": "Apple M3 Pro",
+  "warmups": 2,
+  "repetitions": 11,
+  "points": [
+    {
+      "count": 4,
+      "baseBytes": 5560,
+      "witnessedBytes": 13640,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 1581083,
+            "cpuUs": 1663
+          },
+          "witnessed": {
+            "wallNs": 4090375,
+            "cpuUs": 5938
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 3955250,
+            "cpuUs": 4998
+          },
+          "base": {
+            "wallNs": 1486791,
+            "cpuUs": 2893
+          }
+        },
+        {
+          "base": {
+            "wallNs": 1531334,
+            "cpuUs": 1529
+          },
+          "witnessed": {
+            "wallNs": 3819583,
+            "cpuUs": 3831
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 3813417,
+            "cpuUs": 3811
+          },
+          "base": {
+            "wallNs": 1444625,
+            "cpuUs": 1445
+          }
+        },
+        {
+          "base": {
+            "wallNs": 1442792,
+            "cpuUs": 1444
+          },
+          "witnessed": {
+            "wallNs": 3855584,
+            "cpuUs": 5781
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 3752709,
+            "cpuUs": 3748
+          },
+          "base": {
+            "wallNs": 1493209,
+            "cpuUs": 1491
+          }
+        },
+        {
+          "base": {
+            "wallNs": 1443666,
+            "cpuUs": 1444
+          },
+          "witnessed": {
+            "wallNs": 3809875,
+            "cpuUs": 3810
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 3718458,
+            "cpuUs": 3719
+          },
+          "base": {
+            "wallNs": 1550916,
+            "cpuUs": 1554
+          }
+        },
+        {
+          "base": {
+            "wallNs": 1416166,
+            "cpuUs": 1417
+          },
+          "witnessed": {
+            "wallNs": 3722500,
+            "cpuUs": 3723
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 3781333,
+            "cpuUs": 3789
+          },
+          "base": {
+            "wallNs": 1432417,
+            "cpuUs": 1433
+          }
+        },
+        {
+          "base": {
+            "wallNs": 1425750,
+            "cpuUs": 1426
+          },
+          "witnessed": {
+            "wallNs": 3779542,
+            "cpuUs": 4045
+          }
+        }
+      ]
+    },
+    {
+      "count": 8,
+      "baseBytes": 10202,
+      "witnessedBytes": 23943,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 2949500,
+            "cpuUs": 3989
+          },
+          "witnessed": {
+            "wallNs": 7226708,
+            "cpuUs": 7403
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 7040708,
+            "cpuUs": 7934
+          },
+          "base": {
+            "wallNs": 2685709,
+            "cpuUs": 2689
+          }
+        },
+        {
+          "base": {
+            "wallNs": 2931542,
+            "cpuUs": 5510
+          },
+          "witnessed": {
+            "wallNs": 6952083,
+            "cpuUs": 6963
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 7021625,
+            "cpuUs": 7024
+          },
+          "base": {
+            "wallNs": 2873208,
+            "cpuUs": 2891
+          }
+        },
+        {
+          "base": {
+            "wallNs": 2704917,
+            "cpuUs": 2988
+          },
+          "witnessed": {
+            "wallNs": 7255750,
+            "cpuUs": 7259
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 7254625,
+            "cpuUs": 7272
+          },
+          "base": {
+            "wallNs": 2785792,
+            "cpuUs": 2787
+          }
+        },
+        {
+          "base": {
+            "wallNs": 2804875,
+            "cpuUs": 2811
+          },
+          "witnessed": {
+            "wallNs": 6864292,
+            "cpuUs": 6870
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 6925459,
+            "cpuUs": 7798
+          },
+          "base": {
+            "wallNs": 2687958,
+            "cpuUs": 2690
+          }
+        },
+        {
+          "base": {
+            "wallNs": 2635292,
+            "cpuUs": 2635
+          },
+          "witnessed": {
+            "wallNs": 6756000,
+            "cpuUs": 6757
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 6789583,
+            "cpuUs": 6789
+          },
+          "base": {
+            "wallNs": 2751958,
+            "cpuUs": 3062
+          }
+        },
+        {
+          "base": {
+            "wallNs": 2759625,
+            "cpuUs": 3756
+          },
+          "witnessed": {
+            "wallNs": 6729416,
+            "cpuUs": 6884
+          }
+        }
+      ]
+    },
+    {
+      "count": 16,
+      "baseBytes": 19489,
+      "witnessedBytes": 44568,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 5184250,
+            "cpuUs": 5184
+          },
+          "witnessed": {
+            "wallNs": 13168792,
+            "cpuUs": 13634
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 14893167,
+            "cpuUs": 22638
+          },
+          "base": {
+            "wallNs": 5786791,
+            "cpuUs": 5797
+          }
+        },
+        {
+          "base": {
+            "wallNs": 5960542,
+            "cpuUs": 5866
+          },
+          "witnessed": {
+            "wallNs": 13793958,
+            "cpuUs": 13825
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 13223416,
+            "cpuUs": 13240
+          },
+          "base": {
+            "wallNs": 5712125,
+            "cpuUs": 5727
+          }
+        },
+        {
+          "base": {
+            "wallNs": 5467750,
+            "cpuUs": 5490
+          },
+          "witnessed": {
+            "wallNs": 13732917,
+            "cpuUs": 13776
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 13114792,
+            "cpuUs": 13118
+          },
+          "base": {
+            "wallNs": 5356208,
+            "cpuUs": 5367
+          }
+        },
+        {
+          "base": {
+            "wallNs": 5144583,
+            "cpuUs": 5145
+          },
+          "witnessed": {
+            "wallNs": 12892666,
+            "cpuUs": 12907
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 13101084,
+            "cpuUs": 13111
+          },
+          "base": {
+            "wallNs": 5206917,
+            "cpuUs": 5208
+          }
+        },
+        {
+          "base": {
+            "wallNs": 5202250,
+            "cpuUs": 5219
+          },
+          "witnessed": {
+            "wallNs": 12611875,
+            "cpuUs": 12612
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 12704500,
+            "cpuUs": 13897
+          },
+          "base": {
+            "wallNs": 5045333,
+            "cpuUs": 5046
+          }
+        },
+        {
+          "base": {
+            "wallNs": 5190542,
+            "cpuUs": 5212
+          },
+          "witnessed": {
+            "wallNs": 12780958,
+            "cpuUs": 12792
+          }
+        }
+      ]
+    },
+    {
+      "count": 32,
+      "baseBytes": 38089,
+      "witnessedBytes": 85920,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 10384000,
+            "cpuUs": 10389
+          },
+          "witnessed": {
+            "wallNs": 25513708,
+            "cpuUs": 26271
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 25786459,
+            "cpuUs": 25827
+          },
+          "base": {
+            "wallNs": 11080292,
+            "cpuUs": 11058
+          }
+        },
+        {
+          "base": {
+            "wallNs": 11120292,
+            "cpuUs": 11124
+          },
+          "witnessed": {
+            "wallNs": 27041625,
+            "cpuUs": 27103
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 26850208,
+            "cpuUs": 26857
+          },
+          "base": {
+            "wallNs": 10634667,
+            "cpuUs": 10664
+          }
+        },
+        {
+          "base": {
+            "wallNs": 10693375,
+            "cpuUs": 10707
+          },
+          "witnessed": {
+            "wallNs": 26685250,
+            "cpuUs": 31577
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 27458458,
+            "cpuUs": 28827
+          },
+          "base": {
+            "wallNs": 10845208,
+            "cpuUs": 10880
+          }
+        },
+        {
+          "base": {
+            "wallNs": 10779125,
+            "cpuUs": 10796
+          },
+          "witnessed": {
+            "wallNs": 25233666,
+            "cpuUs": 25262
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 25023584,
+            "cpuUs": 25050
+          },
+          "base": {
+            "wallNs": 10259667,
+            "cpuUs": 10261
+          }
+        },
+        {
+          "base": {
+            "wallNs": 10149667,
+            "cpuUs": 10160
+          },
+          "witnessed": {
+            "wallNs": 24996125,
+            "cpuUs": 26584
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 25144208,
+            "cpuUs": 25172
+          },
+          "base": {
+            "wallNs": 10202542,
+            "cpuUs": 10547
+          }
+        },
+        {
+          "base": {
+            "wallNs": 10239958,
+            "cpuUs": 14651
+          },
+          "witnessed": {
+            "wallNs": 24920583,
+            "cpuUs": 30473
+          }
+        }
+      ]
+    },
+    {
+      "count": 64,
+      "baseBytes": 75289,
+      "witnessedBytes": 168711,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 20517834,
+            "cpuUs": 20566
+          },
+          "witnessed": {
+            "wallNs": 49803875,
+            "cpuUs": 49869
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 50176875,
+            "cpuUs": 50197
+          },
+          "base": {
+            "wallNs": 20645125,
+            "cpuUs": 20676
+          }
+        },
+        {
+          "base": {
+            "wallNs": 20627416,
+            "cpuUs": 20662
+          },
+          "witnessed": {
+            "wallNs": 48842167,
+            "cpuUs": 48870
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 49041167,
+            "cpuUs": 49097
+          },
+          "base": {
+            "wallNs": 20557000,
+            "cpuUs": 20558
+          }
+        },
+        {
+          "base": {
+            "wallNs": 20550375,
+            "cpuUs": 20563
+          },
+          "witnessed": {
+            "wallNs": 49559042,
+            "cpuUs": 49637
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 49814333,
+            "cpuUs": 50190
+          },
+          "base": {
+            "wallNs": 20724167,
+            "cpuUs": 20743
+          }
+        },
+        {
+          "base": {
+            "wallNs": 20584750,
+            "cpuUs": 20604
+          },
+          "witnessed": {
+            "wallNs": 48736208,
+            "cpuUs": 48754
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 48825500,
+            "cpuUs": 48845
+          },
+          "base": {
+            "wallNs": 20703583,
+            "cpuUs": 21025
+          }
+        },
+        {
+          "base": {
+            "wallNs": 20959875,
+            "cpuUs": 21012
+          },
+          "witnessed": {
+            "wallNs": 53270917,
+            "cpuUs": 53321
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 53012459,
+            "cpuUs": 52770
+          },
+          "base": {
+            "wallNs": 22096375,
+            "cpuUs": 22051
+          }
+        },
+        {
+          "base": {
+            "wallNs": 22854667,
+            "cpuUs": 22809
+          },
+          "witnessed": {
+            "wallNs": 52856208,
+            "cpuUs": 53156
+          }
+        }
+      ]
+    },
+    {
+      "count": 128,
+      "baseBytes": 149690,
+      "witnessedBytes": 334505,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 43096584,
+            "cpuUs": 43223
+          },
+          "witnessed": {
+            "wallNs": 103822500,
+            "cpuUs": 103744
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 101193875,
+            "cpuUs": 101302
+          },
+          "base": {
+            "wallNs": 42859208,
+            "cpuUs": 42922
+          }
+        },
+        {
+          "base": {
+            "wallNs": 42660917,
+            "cpuUs": 42743
+          },
+          "witnessed": {
+            "wallNs": 100162250,
+            "cpuUs": 100287
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 101243292,
+            "cpuUs": 101196
+          },
+          "base": {
+            "wallNs": 41665834,
+            "cpuUs": 41642
+          }
+        },
+        {
+          "base": {
+            "wallNs": 42069000,
+            "cpuUs": 42122
+          },
+          "witnessed": {
+            "wallNs": 99963667,
+            "cpuUs": 100037
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 100406750,
+            "cpuUs": 100651
+          },
+          "base": {
+            "wallNs": 42255000,
+            "cpuUs": 42372
+          }
+        },
+        {
+          "base": {
+            "wallNs": 41935709,
+            "cpuUs": 41939
+          },
+          "witnessed": {
+            "wallNs": 104579583,
+            "cpuUs": 102925
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 98237042,
+            "cpuUs": 98885
+          },
+          "base": {
+            "wallNs": 41066209,
+            "cpuUs": 41126
+          }
+        },
+        {
+          "base": {
+            "wallNs": 41294500,
+            "cpuUs": 41368
+          },
+          "witnessed": {
+            "wallNs": 98356291,
+            "cpuUs": 98511
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 97278458,
+            "cpuUs": 97371
+          },
+          "base": {
+            "wallNs": 42170041,
+            "cpuUs": 42229
+          }
+        },
+        {
+          "base": {
+            "wallNs": 42596125,
+            "cpuUs": 42638
+          },
+          "witnessed": {
+            "wallNs": 100503250,
+            "cpuUs": 100608
+          }
+        }
+      ]
+    },
+    {
+      "count": 256,
+      "baseBytes": 298672,
+      "witnessedBytes": 666820,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 83831500,
+            "cpuUs": 84109
+          },
+          "witnessed": {
+            "wallNs": 199466334,
+            "cpuUs": 200057
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 199424208,
+            "cpuUs": 200297
+          },
+          "base": {
+            "wallNs": 87348834,
+            "cpuUs": 87706
+          }
+        },
+        {
+          "base": {
+            "wallNs": 86582792,
+            "cpuUs": 86804
+          },
+          "witnessed": {
+            "wallNs": 199515625,
+            "cpuUs": 199978
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 198600500,
+            "cpuUs": 199146
+          },
+          "base": {
+            "wallNs": 83506042,
+            "cpuUs": 83649
+          }
+        },
+        {
+          "base": {
+            "wallNs": 83743875,
+            "cpuUs": 84098
+          },
+          "witnessed": {
+            "wallNs": 197626083,
+            "cpuUs": 198176
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 199312333,
+            "cpuUs": 199823
+          },
+          "base": {
+            "wallNs": 87106459,
+            "cpuUs": 87510
+          }
+        },
+        {
+          "base": {
+            "wallNs": 87417084,
+            "cpuUs": 87454
+          },
+          "witnessed": {
+            "wallNs": 204250875,
+            "cpuUs": 204769
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 198563333,
+            "cpuUs": 199141
+          },
+          "base": {
+            "wallNs": 82047292,
+            "cpuUs": 82146
+          }
+        },
+        {
+          "base": {
+            "wallNs": 83859084,
+            "cpuUs": 84259
+          },
+          "witnessed": {
+            "wallNs": 197784625,
+            "cpuUs": 198286
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 193901750,
+            "cpuUs": 194297
+          },
+          "base": {
+            "wallNs": 82085625,
+            "cpuUs": 82439
+          }
+        },
+        {
+          "base": {
+            "wallNs": 81431750,
+            "cpuUs": 81527
+          },
+          "witnessed": {
+            "wallNs": 197186666,
+            "cpuUs": 197546
+          }
+        }
+      ]
+    },
+    {
+      "count": 512,
+      "baseBytes": 596784,
+      "witnessedBytes": 1332111,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 163120667,
+            "cpuUs": 163680
+          },
+          "witnessed": {
+            "wallNs": 396126875,
+            "cpuUs": 397327
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 390954958,
+            "cpuUs": 391828
+          },
+          "base": {
+            "wallNs": 163621709,
+            "cpuUs": 164077
+          }
+        },
+        {
+          "base": {
+            "wallNs": 163351500,
+            "cpuUs": 163961
+          },
+          "witnessed": {
+            "wallNs": 390899292,
+            "cpuUs": 392016
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 388866459,
+            "cpuUs": 389813
+          },
+          "base": {
+            "wallNs": 166098667,
+            "cpuUs": 170438
+          }
+        },
+        {
+          "base": {
+            "wallNs": 163980042,
+            "cpuUs": 172247
+          },
+          "witnessed": {
+            "wallNs": 387551500,
+            "cpuUs": 389138
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 386407792,
+            "cpuUs": 388016
+          },
+          "base": {
+            "wallNs": 163255875,
+            "cpuUs": 163715
+          }
+        },
+        {
+          "base": {
+            "wallNs": 162834375,
+            "cpuUs": 163385
+          },
+          "witnessed": {
+            "wallNs": 386165167,
+            "cpuUs": 387168
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 387467250,
+            "cpuUs": 388360
+          },
+          "base": {
+            "wallNs": 170984666,
+            "cpuUs": 171629
+          }
+        },
+        {
+          "base": {
+            "wallNs": 169168292,
+            "cpuUs": 173307
+          },
+          "witnessed": {
+            "wallNs": 389509625,
+            "cpuUs": 397793
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 387940833,
+            "cpuUs": 389218
+          },
+          "base": {
+            "wallNs": 164805833,
+            "cpuUs": 165730
+          }
+        },
+        {
+          "base": {
+            "wallNs": 164414833,
+            "cpuUs": 165023
+          },
+          "witnessed": {
+            "wallNs": 393322000,
+            "cpuUs": 394280
+          }
+        }
+      ]
+    },
+    {
+      "count": 1024,
+      "baseBytes": 1193009,
+      "witnessedBytes": 2665617,
+      "samples": [
+        {
+          "base": {
+            "wallNs": 332541833,
+            "cpuUs": 341054
+          },
+          "witnessed": {
+            "wallNs": 793294209,
+            "cpuUs": 796000
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 801743042,
+            "cpuUs": 804646
+          },
+          "base": {
+            "wallNs": 379745875,
+            "cpuUs": 378160
+          }
+        },
+        {
+          "base": {
+            "wallNs": 337498292,
+            "cpuUs": 343760
+          },
+          "witnessed": {
+            "wallNs": 806741875,
+            "cpuUs": 807034
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 810985292,
+            "cpuUs": 813654
+          },
+          "base": {
+            "wallNs": 343406292,
+            "cpuUs": 348091
+          }
+        },
+        {
+          "base": {
+            "wallNs": 342346500,
+            "cpuUs": 348191
+          },
+          "witnessed": {
+            "wallNs": 807287417,
+            "cpuUs": 808498
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 839528458,
+            "cpuUs": 836950
+          },
+          "base": {
+            "wallNs": 362561041,
+            "cpuUs": 368772
+          }
+        },
+        {
+          "base": {
+            "wallNs": 352136333,
+            "cpuUs": 361704
+          },
+          "witnessed": {
+            "wallNs": 897450875,
+            "cpuUs": 890922
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 860161750,
+            "cpuUs": 857870
+          },
+          "base": {
+            "wallNs": 370922333,
+            "cpuUs": 378049
+          }
+        },
+        {
+          "base": {
+            "wallNs": 352946583,
+            "cpuUs": 353901
+          },
+          "witnessed": {
+            "wallNs": 866299083,
+            "cpuUs": 869712
+          }
+        },
+        {
+          "witnessed": {
+            "wallNs": 876545417,
+            "cpuUs": 867895
+          },
+          "base": {
+            "wallNs": 356372000,
+            "cpuUs": 362481
+          }
+        },
+        {
+          "base": {
+            "wallNs": 358610834,
+            "cpuUs": 359527
+          },
+          "witnessed": {
+            "wallNs": 848806000,
+            "cpuUs": 855368
+          }
+        }
+      ]
+    }
+  ]
+}

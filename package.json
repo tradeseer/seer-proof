@@ -11,6 +11,8 @@
     "demo": "node src/cli.mjs examples/epoch.json examples/pins.json",
     "witness": "node research/witness-demo.mjs",
     "quorum": "node research/quorum.mjs",
+    "figures": "node research/figures.mjs",
+    "benchmark": "node research/benchmark.mjs",
     "experiment": "node research/omissions.mjs",
     "reproduce": "node research/reproduce.mjs"
   }

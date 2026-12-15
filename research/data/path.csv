@@ -1,0 +1,13 @@
+slot,entry,review,cumulativeAgentMicroUSD,cumulativeHoldMicroUSD,exitEffectMicroUSD
+1,long,exit,2873500,-5124500,7998000
+2,short,hold,6752500,-1245500,0
+3,long,hold,-371000,-8369000,0
+4,pass,flat,-371000,-8369000,0
+5,timeout,flat,-371000,-8369000,0
+6,short,exit,-2497000,-2489000,-8006000
+7,long,exit,-3621500,-8613000,4999500
+8,short,hold,-6746000,-11737500,0
+9,pass,flat,-6746000,-11737500,0
+10,long,timeout,-5863500,-10855000,0
+11,short,exit,-3977500,-9967500,998500
+12,long,hold,-6093500,-12083500,0

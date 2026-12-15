@@ -9,3 +9,7 @@ The most useful contribution is a small counterexample that changes a conclusion
 5. Keep examples synthetic and free of proprietary prompts, API tokens, private keys, provider logs and real account identifiers. The v0.1 fixture key derivation is intentionally public. Keep observer databases and their fresh private keys outside the repository.
 
 Relevant open questions include how to enumerate adaptive triggers, how to detect withheld runs, and when aggregate venue data can identify path-dependent metrics. Contributions are under the [MIT license](LICENSE). See [security reporting](SECURITY.md) for sensitive findings.
+
+### Figures and computing experiments
+
+Run `node research/figures.mjs` to check the published SVGs and CSVs. Use `--write` only when intentionally regenerating them. Keep new benchmark samples separate from the archived reference run. Preserve machine metadata, repeat count, units and the timed region. Re-execute [the notebook](research/replication.ipynb) if the underlying analysis changes.

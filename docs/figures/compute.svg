@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="526" viewBox="0 0 1000 526" role="img" aria-labelledby="title desc">
+<title id="title">What does independent verification cost?</title>
+<desc id="desc">Median wall time and p10 to p90 over 11 samples per point. Both axes use logarithmic scales.</desc>
+<rect x="0" y="0" width="1000" height="526" rx="16" fill="#0d121b"/>
+<text x="38" y="39" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="start" font-weight="600" fill="#58e2c2">FIG. 04   /   COMPUTE</text>
+<text x="962" y="39" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="600" fill="#818ea3">SEER PROOF</text>
+<text x="38" y="83" font-family="system-ui,Arial,sans-serif" font-size="29" text-anchor="start" font-weight="650" fill="#f2f5f9">What does independent verification cost?</text>
+<text x="38" y="115" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#a5afc0">Median wall time and p10 to p90 over 11 samples per point. Both axes use logarithmic scales.</text>
+<text x="39" y="149" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" text-anchor="start" font-weight="600" fill="#818ea3">MILLISECONDS</text>
+<path d="M93 408 L738 408" stroke="#293241" stroke-width="1"/>
+<text x="76" y="413" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">1</text>
+<path d="M93 370.94 L738 370.94" stroke="#293241" stroke-width="1"/>
+<text x="76" y="375.94" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">3</text>
+<path d="M93 330.33 L738 330.33" stroke="#293241" stroke-width="1"/>
+<text x="76" y="335.33" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">10</text>
+<path d="M93 293.28 L738 293.28" stroke="#293241" stroke-width="1"/>
+<text x="76" y="298.28" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">30</text>
+<path d="M93 252.67 L738 252.67" stroke="#293241" stroke-width="1"/>
+<text x="76" y="257.67" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">100</text>
+<path d="M93 215.61 L738 215.61" stroke="#293241" stroke-width="1"/>
+<text x="76" y="220.61" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">300</text>
+<path d="M93 175 L738 175" stroke="#293241" stroke-width="1"/>
+<text x="76" y="180" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">1,000</text>
+<path d="M93 175 L93 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="93" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">4</text>
+<path d="M173.63 175 L173.63 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="173.63" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">8</text>
+<path d="M254.25 175 L254.25 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="254.25" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">16</text>
+<path d="M334.88 175 L334.88 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="334.88" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">32</text>
+<path d="M415.5 175 L415.5 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="415.5" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">64</text>
+<path d="M496.13 175 L496.13 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="496.13" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">128</text>
+<path d="M576.75 175 L576.75 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="576.75" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">256</text>
+<path d="M657.38 175 L657.38 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="657.38" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">512</text>
+<path d="M738 175 L738 408" stroke="#293241" stroke-width="1" stroke-dasharray="2 5"/>
+<text x="738" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">1,024</text>
+<polyline points="93,362.88 173.63,342.6 254.25,321.19 334.88,298.74 415.5,276.18 496.13,252.53 576.75,229.52 657.38,206.86 738,180.9" fill="none" stroke="#58e2c2" stroke-width="2.7" stroke-linejoin="round"/>
+<path d="M93 363.67 L93 361.62" stroke="#58e2c2" stroke-width="2"/>
+<path d="M88 363.67 L98 363.67" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M88 361.62 L98 361.62" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="93" cy="362.88" r="3" fill="#58e2c2"/>
+<path d="M173.63 343.56 L173.63 341.16" stroke="#58e2c2" stroke-width="2"/>
+<path d="M168.63 343.56 L178.63 343.56" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M168.63 341.16 L178.63 341.16" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="173.63" cy="342.6" r="3" fill="#58e2c2"/>
+<path d="M254.25 322.26 L254.25 319.48" stroke="#58e2c2" stroke-width="2"/>
+<path d="M249.25 322.26 L259.25 322.26" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M249.25 319.48 L259.25 319.48" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="254.25" cy="321.19" r="3" fill="#58e2c2"/>
+<path d="M334.88 299.43 L334.88 296.78" stroke="#58e2c2" stroke-width="2"/>
+<path d="M329.88 299.43 L339.88 299.43" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M329.88 296.78 L339.88 296.78" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="334.88" cy="298.74" r="3" fill="#58e2c2"/>
+<path d="M415.5 276.85 L415.5 274.07" stroke="#58e2c2" stroke-width="2"/>
+<path d="M410.5 276.85 L420.5 276.85" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M410.5 274.07 L420.5 274.07" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="415.5" cy="276.18" r="3" fill="#58e2c2"/>
+<path d="M496.13 253.27 L496.13 251.4" stroke="#58e2c2" stroke-width="2"/>
+<path d="M491.13 253.27 L501.13 253.27" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M491.13 251.4 L501.13 251.4" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="496.13" cy="252.53" r="3" fill="#58e2c2"/>
+<path d="M576.75 229.76 L576.75 229.37" stroke="#58e2c2" stroke-width="2"/>
+<path d="M571.75 229.76 L581.75 229.76" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M571.75 229.37 L581.75 229.37" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="576.75" cy="229.52" r="3" fill="#58e2c2"/>
+<path d="M657.38 207.07 L657.38 206.47" stroke="#58e2c2" stroke-width="2"/>
+<path d="M652.38 207.07 L662.38 207.07" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M652.38 206.47 L662.38 206.47" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="657.38" cy="206.86" r="3" fill="#58e2c2"/>
+<path d="M738 182.45 L738 179.44" stroke="#58e2c2" stroke-width="2"/>
+<path d="M733 182.45 L743 182.45" stroke="#58e2c2" stroke-width="1.5"/>
+<path d="M733 179.44 L743 179.44" stroke="#58e2c2" stroke-width="1.5"/>
+<circle cx="738" cy="180.9" r="3" fill="#58e2c2"/>
+<path d="M746 180.9 L786 178" stroke="#58e2c2" stroke-width="1.2"/>
+<text x="802" y="183" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="600" fill="#58e2c2">Three journals</text>
+<text x="802" y="212" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" text-anchor="start" font-weight="600" fill="#f2f5f9">839.5 ms</text>
+<polyline points="93,395.59 173.63,373.76 254.25,352.35 334.88,328.26 415.5,305.88 496.13,281.79 576.75,258.62 657.38,235.98 738,210.13" fill="none" stroke="#9eafff" stroke-width="2.7" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M93 396.04 L93 393.2" stroke="#9eafff" stroke-width="2"/>
+<path d="M88 396.04 L98 396.04" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M88 393.2 L98 393.2" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="93" cy="395.59" r="3" fill="#9eafff"/>
+<path d="M173.63 374.68 L173.63 371.72" stroke="#9eafff" stroke-width="2"/>
+<path d="M168.63 374.68 L178.63 374.68" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M168.63 371.72 L178.63 371.72" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="173.63" cy="373.76" r="3" fill="#9eafff"/>
+<path d="M254.25 352.75 L254.25 348.78" stroke="#9eafff" stroke-width="2"/>
+<path d="M249.25 352.75 L259.25 352.75" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M249.25 348.78 L259.25 348.78" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="254.25" cy="352.35" r="3" fill="#9eafff"/>
+<path d="M334.88 329.66 L334.88 326.87" stroke="#9eafff" stroke-width="2"/>
+<path d="M329.88 329.66 L339.88 329.66" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M329.88 326.87 L339.88 326.87" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="334.88" cy="328.26" r="3" fill="#9eafff"/>
+<path d="M415.5 306.04 L415.5 303.59" stroke="#9eafff" stroke-width="2"/>
+<path d="M410.5 306.04 L420.5 306.04" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M410.5 303.59 L420.5 303.59" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="415.5" cy="305.88" r="3" fill="#9eafff"/>
+<path d="M496.13 282.5 L496.13 281.24" stroke="#9eafff" stroke-width="2"/>
+<path d="M491.13 282.5 L501.13 282.5" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M491.13 281.24 L501.13 281.24" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="496.13" cy="281.79" r="3" fill="#9eafff"/>
+<path d="M576.75 259.34 L576.75 257.23" stroke="#9eafff" stroke-width="2"/>
+<path d="M571.75 259.34 L581.75 259.34" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M571.75 257.23 L581.75 257.23" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="576.75" cy="258.62" r="3" fill="#9eafff"/>
+<path d="M657.38 236.16 L657.38 234.93" stroke="#9eafff" stroke-width="2"/>
+<path d="M652.38 236.16 L662.38 236.16" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M652.38 234.93 L662.38 234.93" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="657.38" cy="235.98" r="3" fill="#9eafff"/>
+<path d="M738 211.64 L738 208.45" stroke="#9eafff" stroke-width="2"/>
+<path d="M733 211.64 L743 211.64" stroke="#9eafff" stroke-width="1.5"/>
+<path d="M733 208.45 L743 208.45" stroke="#9eafff" stroke-width="1.5"/>
+<circle cx="738" cy="210.13" r="3" fill="#9eafff"/>
+<path d="M746 210.13 L786 275" stroke="#9eafff" stroke-width="1.2"/>
+<text x="802" y="280" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="600" fill="#9eafff">Base</text>
+<text x="802" y="309" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="20" text-anchor="start" font-weight="600" fill="#f2f5f9">352.9 ms</text>
+<text x="960" y="435" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" text-anchor="end" font-weight="600" fill="#818ea3">SLOTS</text>
+<path d="M38 460 L962 460" stroke="#293241" stroke-width="1"/>
+<text x="39" y="496" font-family="system-ui,Arial,sans-serif" font-size="15" text-anchor="start" font-weight="400" fill="#a5afc0">Apple M3 Pro    /    Node v22.23.4</text>
+<text x="960" y="496" font-family="system-ui,Arial,sans-serif" font-size="15" text-anchor="end" font-weight="400" fill="#a5afc0">Canonical decoding + cryptography + replay</text>
+</svg>

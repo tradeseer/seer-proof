@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="528" viewBox="0 0 1000 528" role="img" aria-labelledby="title desc">
+<title id="title">A single omission flips the sign of the result</title>
+<desc id="desc">Net P&amp;L across all 4,095 nonempty subsets of the same 12 synthetic slots. Each bar spans $0.50.</desc>
+<rect x="0" y="0" width="1000" height="528" rx="16" fill="#0d121b"/>
+<text x="38" y="39" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="start" font-weight="600" fill="#58e2c2">FIG. 01   /   SELECTIVE DISCLOSURE</text>
+<text x="962" y="39" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="600" fill="#818ea3">SEER PROOF</text>
+<text x="38" y="83" font-family="system-ui,Arial,sans-serif" font-size="29" text-anchor="start" font-weight="650" fill="#f2f5f9">A single omission flips the sign of the result</text>
+<text x="38" y="115" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="400" fill="#a5afc0">Net P&amp;L across all 4,095 nonempty subsets of the same 12 synthetic slots. Each bar spans $0.50.</text>
+<path d="M87 411 L955 411" stroke="#293241" stroke-width="1"/>
+<text x="70" y="416" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">0</text>
+<path d="M87 361.89 L955 361.89" stroke="#293241" stroke-width="1"/>
+<text x="70" y="366.89" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">40</text>
+<path d="M87 312.78 L955 312.78" stroke="#293241" stroke-width="1"/>
+<text x="70" y="317.78" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">80</text>
+<path d="M87 263.67 L955 263.67" stroke="#293241" stroke-width="1"/>
+<text x="70" y="268.67" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">120</text>
+<path d="M87 214.56 L955 214.56" stroke="#293241" stroke-width="1"/>
+<text x="70" y="219.56" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="end" font-weight="400" fill="#a5afc0">160</text>
+<rect x="88" y="401.18" width="14.7" height="9.82" rx="1.5" fill="#ff8b76"/>
+<rect x="104.69" y="411" width="14.7" height="0" rx="1.5" fill="#ff8b76"/>
+<rect x="121.38" y="401.18" width="14.7" height="9.82" rx="1.5" fill="#ff8b76"/>
+<rect x="138.08" y="401.18" width="14.7" height="9.82" rx="1.5" fill="#ff8b76"/>
+<rect x="154.77" y="391.36" width="14.7" height="19.64" rx="1.5" fill="#ff8b76"/>
+<rect x="171.46" y="391.36" width="14.7" height="19.64" rx="1.5" fill="#ff8b76"/>
+<rect x="188.15" y="361.89" width="14.7" height="49.11" rx="1.5" fill="#ff8b76"/>
+<rect x="204.85" y="381.53" width="14.7" height="29.47" rx="1.5" fill="#ff8b76"/>
+<rect x="221.54" y="342.24" width="14.7" height="68.76" rx="1.5" fill="#ff8b76"/>
+<rect x="238.23" y="371.71" width="14.7" height="39.29" rx="1.5" fill="#ff8b76"/>
+<rect x="254.92" y="322.6" width="14.7" height="88.4" rx="1.5" fill="#ff8b76"/>
+<rect x="271.62" y="342.24" width="14.7" height="68.76" rx="1.5" fill="#ff8b76"/>
+<rect x="288.31" y="283.31" width="14.7" height="127.69" rx="1.5" fill="#ff8b76"/>
+<rect x="305" y="332.42" width="14.7" height="78.58" rx="1.5" fill="#ff8b76"/>
+<rect x="321.69" y="273.49" width="14.7" height="137.51" rx="1.5" fill="#ff8b76"/>
+<rect x="338.38" y="302.96" width="14.7" height="108.04" rx="1.5" fill="#ff8b76"/>
+<rect x="355.08" y="224.38" width="14.7" height="186.62" rx="1.5" fill="#ff8b76"/>
+<rect x="371.77" y="312.78" width="14.7" height="98.22" rx="1.5" fill="#ff8b76"/>
+<rect x="388.46" y="224.38" width="14.7" height="186.62" rx="1.5" fill="#ff8b76"/>
+<rect x="405.15" y="273.49" width="14.7" height="137.51" rx="1.5" fill="#ff8b76"/>
+<rect x="421.85" y="224.38" width="14.7" height="186.62" rx="1.5" fill="#ff8b76"/>
+<rect x="438.54" y="263.67" width="14.7" height="147.33" rx="1.5" fill="#ff8b76"/>
+<rect x="455.23" y="234.2" width="14.7" height="176.8" rx="1.5" fill="#ff8b76"/>
+<rect x="471.92" y="244.02" width="14.7" height="166.98" rx="1.5" fill="#ff8b76"/>
+<rect x="488.62" y="214.56" width="14.7" height="196.44" rx="1.5" fill="#ff8b76"/>
+<rect x="505.31" y="244.02" width="14.7" height="166.98" rx="1.5" fill="#ff8b76"/>
+<rect x="522" y="234.2" width="14.7" height="176.8" rx="1.5" fill="#ff8b76"/>
+<rect x="538.69" y="224.38" width="14.7" height="186.62" rx="1.5" fill="#ff8b76"/>
+<rect x="555.38" y="244.02" width="14.7" height="166.98" rx="1.5" fill="#ff8b76"/>
+<rect x="572.08" y="234.2" width="14.7" height="176.8" rx="1.5" fill="#ff8b76"/>
+<rect x="588.77" y="263.67" width="14.7" height="147.33" rx="1.5" fill="#ff8b76"/>
+<rect x="605.46" y="224.38" width="14.7" height="186.62" rx="1.5" fill="#ff8b76"/>
+<rect x="622.15" y="283.31" width="14.7" height="127.69" rx="1.5" fill="#58e2c2"/>
+<rect x="638.85" y="224.38" width="14.7" height="186.62" rx="1.5" fill="#58e2c2"/>
+<rect x="655.54" y="302.96" width="14.7" height="108.04" rx="1.5" fill="#58e2c2"/>
+<rect x="672.23" y="234.2" width="14.7" height="176.8" rx="1.5" fill="#58e2c2"/>
+<rect x="688.92" y="302.96" width="14.7" height="108.04" rx="1.5" fill="#58e2c2"/>
+<rect x="705.62" y="273.49" width="14.7" height="137.51" rx="1.5" fill="#58e2c2"/>
+<rect x="722.31" y="322.6" width="14.7" height="88.4" rx="1.5" fill="#58e2c2"/>
+<rect x="739" y="293.13" width="14.7" height="117.87" rx="1.5" fill="#58e2c2"/>
+<rect x="755.69" y="342.24" width="14.7" height="68.76" rx="1.5" fill="#58e2c2"/>
+<rect x="772.38" y="322.6" width="14.7" height="88.4" rx="1.5" fill="#58e2c2"/>
+<rect x="789.08" y="371.71" width="14.7" height="39.29" rx="1.5" fill="#58e2c2"/>
+<rect x="805.77" y="342.24" width="14.7" height="68.76" rx="1.5" fill="#58e2c2"/>
+<rect x="822.46" y="381.53" width="14.7" height="29.47" rx="1.5" fill="#58e2c2"/>
+<rect x="839.15" y="361.89" width="14.7" height="49.11" rx="1.5" fill="#58e2c2"/>
+<rect x="855.85" y="391.36" width="14.7" height="19.64" rx="1.5" fill="#58e2c2"/>
+<rect x="872.54" y="391.36" width="14.7" height="19.64" rx="1.5" fill="#58e2c2"/>
+<rect x="889.23" y="401.18" width="14.7" height="9.82" rx="1.5" fill="#58e2c2"/>
+<rect x="905.92" y="401.18" width="14.7" height="9.82" rx="1.5" fill="#58e2c2"/>
+<rect x="922.62" y="411" width="14.7" height="0" rx="1.5" fill="#58e2c2"/>
+<rect x="939.31" y="401.18" width="14.7" height="9.82" rx="1.5" fill="#58e2c2"/>
+<text x="87" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">-16</text>
+<text x="153.77" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">-14</text>
+<text x="220.54" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">-12</text>
+<text x="287.31" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">-10</text>
+<text x="354.08" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">-8</text>
+<text x="420.85" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">-6</text>
+<text x="487.62" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">-4</text>
+<text x="554.38" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">-2</text>
+<text x="621.15" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">0</text>
+<text x="687.92" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">2</text>
+<text x="754.69" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">4</text>
+<text x="821.46" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">6</text>
+<text x="888.23" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">8</text>
+<text x="955" y="436" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="14" text-anchor="middle" font-weight="400" fill="#a5afc0">10</text>
+<text x="38" y="171" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="12" text-anchor="start" font-weight="600" fill="#818ea3">SUBSETS</text>
+<path d="M417.72 171 L417.72 411" stroke="#f2f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="417.72" cy="171" r="4" fill="#f2f5f9"/>
+<text x="406.72" y="176" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="end" font-weight="600" fill="#f2f5f9">All slots   −6.09</text>
+<path d="M655.54 171 L655.54 411" stroke="#f2f5f9" stroke-width="1.5" stroke-dasharray="4 4"/>
+<circle cx="655.54" cy="171" r="4" fill="#f2f5f9"/>
+<text x="666.54" y="176" font-family="system-ui,Arial,sans-serif" font-size="16" text-anchor="start" font-weight="600" fill="#f2f5f9">One omitted   +1.03</text>
+<path d="M38 459 L962 459" stroke="#293241" stroke-width="1"/>
+<rect x="40" y="486" width="10" height="10" rx="2" fill="#ff8b76"/>
+<text x="59" y="497" font-family="system-ui,Arial,sans-serif" font-size="15" text-anchor="start" font-weight="400" fill="#f2f5f9">2,896 negative</text>
+<rect x="252" y="486" width="10" height="10" rx="2" fill="#58e2c2"/>
+<text x="271" y="497" font-family="system-ui,Arial,sans-serif" font-size="15" text-anchor="start" font-weight="400" fill="#f2f5f9">1,192 positive</text>
+<rect x="454" y="486" width="10" height="10" rx="2" fill="#a5afc0"/>
+<text x="473" y="497" font-family="system-ui,Arial,sans-serif" font-size="15" text-anchor="start" font-weight="400" fill="#f2f5f9">7 flat (excluded from bars)</text>
+<text x="960" y="497" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13" text-anchor="end" font-weight="600" fill="#818ea3">NET P&amp;L  /  USD</text>
+</svg>

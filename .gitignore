@@ -9,3 +9,5 @@ __pycache__/
 *.sqlite*
 *.db*
 *.observer/
+.ipynb_checkpoints/
+my-run.json

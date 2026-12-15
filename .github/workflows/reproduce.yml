@@ -19,5 +19,6 @@ jobs:
           package-manager-cache: false
       - run: node --test test/*.test.mjs
       - run: node research/reproduce.mjs
+      - run: node research/figures.mjs
       - run: python3 research/oracle.py
       - run: node research/witness-demo.mjs
